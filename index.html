@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apple & Pine - Store Analytics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Apple &amp; Pine store analytics</h1>
+    <p class="subtitle">Sample data for a home and lifestyle shop, up to 29 Nov 2026.</p>
+
+    <!-- filters -->
+    <div class="filters">
+      <div class="toggle" id="rangeButtons">
+        <button data-days="7">7 days</button>
+        <button data-days="30">30 days</button>
+        <button data-days="90">90 days</button>
+      </div>
+      <select id="channelSelect"></select>
+      <select id="categorySelect"></select>
+    </div>
+
+    <div class="summary" id="summary"></div>
+    <div class="kpis" id="kpis"></div>
+
+    <!-- daily chart -->
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>Daily performance</h2>
+          <p id="chartNote"></p>
+        </div>
+        <div class="toggle" id="metricButtons">
+          <button data-metric="revenue">Revenue</button>
+          <button data-metric="orders">Orders</button>
+          <button data-metric="sessions">Sessions</button>
+        </div>
+      </div>
+      <div id="chart"><div id="tooltip"></div></div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Revenue by channel</h2>
+        <p class="hint">Click a channel to filter</p>
+        <div id="channelBars"></div>
+      </div>
+      <div class="card">
+        <h2>Revenue by category</h2>
+        <p class="hint">Click a category to filter</p>
+        <div id="categoryBars"></div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Conversion funnel</h2>
+        <p class="hint">Share of sessions reaching each step</p>
+        <div id="funnel"></div>
+      </div>
+      <div class="card">
+        <h2>Customers</h2>
+        <p class="hint">New and returning buyers</p>
+        <div id="customers"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Top products</h2>
+      <div class="scroll"><table id="productTable"></table></div>
+    </div>
+    <div class="card">
+      <h2>Marketing campaigns</h2>
+      <div class="scroll"><table id="campaignTable"></table></div>
+    </div>
+
+    <p class="note">All numbers are made-up sample data. Changes compare with the previous period of the same length.</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
