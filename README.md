@@ -128,9 +128,10 @@ This project uses automatically generated sample data for demonstration purposes
 
 ## 👨‍💻 Author
 
-**Your Name**
+**h
+Harsh vardhan**
 
-GitHub: [Your GitHub Profile](https://github.com/your-username)
+GitHub: [Your GitHub Profile](https://github.com/Ravana0)
 
 ## 📄 License
 
