@@ -127,6 +127,11 @@ This project uses automatically generated sample data for demonstration purposes
 - AI-powered sales forecasting.
 
 ## 👨‍💻 Author
+##  screenshot 
+<img width="863" height="702" alt="Screenshot 2026-12-01 205129" src="https://github.com/user-attachments/assets/b800929b-a0c0-4cd4-8fdf-e98979559677" />
+<img width="960" height="684" alt="Screenshot 2026-12-01 205040" src="https://github.com/user-attachments/assets/71668c84-dbc9-40c3-a58d-d09f9676443c" />
+<img width="881" height="696" alt="Screenshot 2026-12-01 205104" src="https://github.com/user-attachments/assets/829c0371-ba2d-4dd2-9b07-3aaf79231099" />
+<img width="871" height="705" alt="Screenshot 2026-12-01 205118" src="https://github.com/user-attachments/assets/716636d6-00b7-4909-abb5-0d3de192cacf" />
 
 **h
 Harsh vardhan**
